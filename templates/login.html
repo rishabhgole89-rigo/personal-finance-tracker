@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Finance Tracker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="card auth-card">
+            <h2 class="text-center">Welcome Back</h2>
+            <p class="text-center mt-1" style="color: var(--text-muted);">Login to continue</p>
+            <form id="loginForm" class="mt-2">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="username" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="password" required>
+                </div>
+                <button type="submit" class="btn mt-1">Login</button>
+            </form>
+            <p class="text-center mt-2">New here? <a href="/register" style="color: var(--primary);">Create an account</a></p>
+        </div>
+    </div>
+    <script src="/static/main.js"></script>
+</body>
+</html>

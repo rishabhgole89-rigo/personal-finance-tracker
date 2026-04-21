@@ -1,0 +1,50 @@
+:root {
+    --bg-color: #f4f5f7;
+    --surface: #ffffff;
+    --primary: #00d09c; /* Groww-style green */
+    --primary-hover: #00b386;
+    --text-main: #333333;
+    --text-muted: #777777;
+    --border: #e2e8f0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', -apple-system, sans-serif; }
+
+body { background-color: var(--bg-color); color: var(--text-main); }
+
+/* Layouts */
+.auth-container { display: flex; justify-content: center; align-items: center; height: 100vh; }
+.card { background: var(--surface); padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); width: 100%; }
+.auth-card { max-width: 400px; }
+
+.dashboard-container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; }
+
+.grid-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; }
+@media(max-width: 768px) { .grid-layout { grid-template-columns: 1fr; } }
+
+/* Forms & Inputs */
+.form-group { margin-bottom: 1rem; }
+.form-group label { display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-size: 0.9rem; }
+input, select { width: 100%; padding: 0.75rem; border: 1px solid var(--border); border-radius: 8px; outline: none; transition: 0.2s; }
+input:focus, select:focus { border-color: var(--primary); }
+
+/* Buttons */
+.btn { width: 100%; padding: 0.75rem; background: var(--primary); color: white; border: none; border-radius: 8px; font-weight: 600; cursor: pointer; transition: 0.2s; }
+.btn:hover { background: var(--primary-hover); }
+.btn-outline { background: transparent; border: 1px solid var(--border); color: var(--text-main); width: auto; padding: 0.5rem 1rem;}
+.btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { padding: 0.75rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { color: var(--text-muted); font-weight: 500; font-size: 0.9rem; }
+
+/* Utilities */
+.text-center { text-align: center; }
+.mt-1 { margin-top: 1rem; }
+.mt-2 { margin-top: 2rem; }
+.tabs { display: flex; gap: 1rem; margin-bottom: 1rem; }
+.tab { padding: 0.5rem 1rem; cursor: pointer; border-bottom: 2px solid transparent; color: var(--text-muted); }
+.tab.active { border-bottom-color: var(--primary); color: var(--primary); font-weight: 600; }
+.hidden { display: none; }
